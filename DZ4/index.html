@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="shortcut icon" href="./favicon.png" type="image/png" title="favicon">
+</head>
+
+<body>
+    <form>
+        <fieldset class="forminsert">
+            <h3 class="h3">Ваши личные данные</h3>
+            <section class="top-section">
+                <label class="label">
+                    <!-- <div id="div1">Ваше имя</div> -->
+                    <input class="input" type="text" placeholder="Имя" required name="name">
+                </label>
+                <label class="label">
+                    <!-- <div>Ваш возраст</div> -->
+                    <input class="input" type="number" inputmode="numeric" placeholder="Возраст" required name="age">
+                </label>
+                <label class="label">
+                    <!-- <div>Ваш номер телефона</div> -->
+                    <input class="input" type="tel" inputmode="tel" placeholder="Номер телефона" required name="phone">
+                </label>
+                <label class="label">
+                    <!-- <div>Ваша почта</div> -->
+                    <input class="input" type="email" inputmode="email" placeholder="Почта" required name="email">
+                </label>
+                <label class="label">
+                    <!-- <div>Ваше сообщение</div> -->
+                    <textarea class="textarea" name="textarea" placeholder="Ваше сообщение" name="message"></textarea>
+                </label>
+            </section>
+        </fieldset>
+        <fieldset class="formsend">
+            <label class="label" id="label-end">
+                <input class="checkbox" type="checkbox" name="rules" required><span class="rules" value="rules">Я
+                    принимаю <a id="link-rules" href="#">правила</a>
+                </span>
+            </label>
+            <button class="button" type="submit">Отправить</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>

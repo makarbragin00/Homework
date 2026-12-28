@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #3e1f47;
+}
+form {
+    margin: 20px auto;
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0b525b;
+}
+.forminsert {
+        border-radius: 10px 10px 0 0;
+        border-collapse: collapse;
+        border-bottom: none;
+        padding: 0;
+        border: none;
+        margin: 0;
+}
+.h3 {
+    padding: 20px 5px 20px 0;
+    margin: 0;
+    border-radius: 10px 10px 0 0;
+    background-color: #144552;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+.top-section {
+    text-align: center;
+    padding-top: 20px;
+}
+div {
+    width: 250px;
+}
+#div1 {
+    margin-top: 10px;
+}
+.label {
+    box-sizing: border-box;
+    display: block;
+    margin: 0 5px 20px 25px;
+    width: 250px;
+    min-height: 30px;
+}
+.input {
+    border-radius: 5px;
+    margin: auto;
+    width: 250px;
+    height: 30px;
+    text-align: center;
+    border: none;
+    padding: 0;
+}
+.textarea {
+    box-sizing: border-box;
+    border-radius: 5px;
+    width: 250px;
+    height: 30px;
+    min-height: 30px;
+    resize: vertical;
+    max-height: 300px;
+    text-align: center;
+    vertical-align: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    padding: 0;
+}
+.formsend {
+    border-radius: 0 0 10px 10px;
+    border-collapse: collapse;
+    border-top: none;
+    padding: 0;
+    background-color: #144552;
+    border: none;
+    margin: 0;
+}
+.rules {
+    font-size: 14px;
+    width: 200px;
+}
+.checkbox {
+    cursor: pointer;
+}
+#label-end {
+    margin-top: 10px;
+    margin-bottom: 0;
+    text-align: center;
+}
+.button {
+    margin: 0 5px 10px 25px;
+    border: none;
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #4d194d;
+    color: white;
+}
+#link-rules {
+    color: white;
+    text-decoration: underline;
+    font-style: italic;
+}
