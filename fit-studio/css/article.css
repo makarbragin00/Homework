@@ -1,0 +1,71 @@
+html {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 400;
+}
+body * {
+    box-sizing: border-box;
+}
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+.article {
+    padding-top: 15px;
+    padding-bottom: 40px;
+    margin-bottom: 120px;
+}
+.container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.article-title {
+    font-family: Oswald, sans-serif;
+    max-width: 596px;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 115%;
+    text-transform: uppercase;
+    color: #2C332F;
+    margin-bottom: 40px;
+}
+.article-text {
+    font-family: Ubuntu;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 130%;
+    margin-bottom: 20px;
+}
+.article-image {
+    max-width: 1220px;
+    width: 100%;
+    margin: 0;
+    margin-top: 60px;
+    margin-bottom: 80px;
+}
+.h2 {
+    margin-bottom: 40px;
+    max-width: 596px;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 115%;
+    text-transform: uppercase;
+    color: #2C332F;
+}
+.article-list {
+    padding: 0 0 0 18px;
+}
+.article-list-item {
+    padding: 0;
+    margin-bottom: 12px;
+    font-family: Ubuntu;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 130%;
+}
+.article-video {
+    width: 100%;
+    margin-bottom: 40px;
+}
+.article-list-margin-bottom {
+    margin-bottom: 80px;
+}
